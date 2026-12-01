@@ -5,9 +5,9 @@
 cask "a-file-manager" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.0"
-  sha256 arm:   "da6e55d291119def33d3f6fd0e8d9da90b8ce6b282d47832e37879bfe9ec6117",
-         intel: "ac1227d199202abe9cd324a5142dd626d6e24040c838cece252490dd27c47c28"
+  version "0.5.0"
+  sha256 arm:   "38a3f91d5b0a077bbc6d44ae166ed7bf47cd4216f44f57bb3326ae46dc9b796f",
+         intel: "02b1bb2cab1c1da1c6bb1a8019d4016f2aaf0056f49341d3009b8baf456b3354"
 
   url "https://github.com/awamwang/a-file-manager/releases/download/v#{version}/A.File.Manager_#{version}_#{arch}.app.zip"
   name "A File Manager"
